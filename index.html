@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartFit Pro</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== BODY ========== */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+/* ========== HEADER ========== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #111;
+    color: white;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00bcd4;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1517341725089-3e0bca31f9ad?auto=format&fit=crop&w=1400&q=80')
+                no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+/* ========== BUTTON ========== */
+.btn {
+    display: inline-block;
+    background-color: #00bcd4;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0097a7;
+}
+
+/* ========== FEATURES SECTION ========== */
+.features {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.features h2 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ========== TESTIMONIALS ========== */
+.testimonials {
+    padding: 80px 50px;
+    background-color: #e0f7fa;
+    text-align: center;
+}
+
+.testimonial-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.testimonial {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* ========== CONTACT SECTION ========== */
+.contact {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: white;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 15px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .features,
+    .testimonials,
+    .contact {
+        padding: 40px 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">SmartFit Pro</div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div>
+        <h1>Track Your Fitness Smartly</h1>
+        <p>The ultimate smartwatch for health tracking and performance monitoring.</p>
+        <a href="#features" class="btn">Explore Features</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+    <h2>Product Features</h2>
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h3>Heart Rate Monitor</h3>
+            <p>Real-time heart rate tracking with smart alerts.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Sleep Analysis</h3>
+            <p>Track sleep patterns and improve your rest quality.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Water Resistant</h3>
+            <p>Designed for swimmers and outdoor enthusiasts.</p>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+    <h2>What Users Say</h2>
+    <div class="testimonial-container">
+        <div class="testimonial">
+            <p>"SmartFit Pro transformed my workout routine!"</p>
+            <h4>- Riya</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>"Accurate tracking and stylish design."</p>
+            <h4>- Arun</h4>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Get Yours Today</h2>
+    <p>Start your fitness journey with SmartFit Pro.</p>
+    <a href="#" class="btn">Buy Now</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 SmartFit Pro. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
